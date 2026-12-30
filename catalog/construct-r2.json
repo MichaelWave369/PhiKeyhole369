@@ -1,0 +1,13 @@
+{
+  "format": "phi.construct.capability-catalog/1",
+  "entries": [
+    {
+      "producer": "focusbridge21",
+      "capability": "audio.funk-sync.describe",
+      "handoff": "phi.construct.handoff/1",
+      "mode": "review-only",
+      "authority": "none",
+      "evidence": "synthetic-only"
+    }
+  ]
+}
